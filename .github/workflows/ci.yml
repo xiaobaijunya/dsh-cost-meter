@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Host tests (pricing, projection, status, apply, subagents, optional replay)
+        run: node tests/host/run-all.mjs
+      - name: Client bundle harness (mock module loader, no browser needed)
+        run: node tests/client/harness.mjs

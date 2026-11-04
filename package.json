@@ -1,0 +1,50 @@
+{
+  "name": "dsh-cost-meter",
+  "version": "0.2.0",
+  "description": "Estimated CNY API cost for each turn and for the session token total in the DSH composer, using DeepSeek per-model and peak/off-peak pricing, with a separate subagent cost breakdown.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "usage",
+    "cost",
+    "pricing",
+    "token",
+    "subagent"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "files": [
+    "lib",
+    "client",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./assets/icon-180.png",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaobaijunya/dsh-cost-meter.git"
+  },
+  "homepage": "https://github.com/xiaobaijunya/dsh-cost-meter#readme",
+  "bugs": {
+    "url": "https://github.com/xiaobaijunya/dsh-cost-meter/issues"
+  },
+  "scripts": {
+    "test": "node tests/host/run-all.mjs && node tests/client/harness.mjs"
+  }
+}

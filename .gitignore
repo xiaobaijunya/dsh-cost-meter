@@ -1,0 +1,9 @@
+# local development / internal notes (not part of the published plugin)
+DESIGN.md
+tools/RESEARCH.md
+tests/host/.tmp/
+tests/client/.tmp/
+node_modules/
+*.tgz
+.DS_Store
+Thumbs.db

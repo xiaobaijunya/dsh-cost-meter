@@ -1,0 +1,4 @@
+# dsh-cost-meter bundle patch: inserted by `dsh plugin add`.
+- insert:
+    - id: dsh-cost-meter
+      name: dsh-cost-meter

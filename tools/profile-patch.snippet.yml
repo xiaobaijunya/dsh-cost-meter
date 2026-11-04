@@ -1,0 +1,26 @@
+# ============================================================================
+# dsh-cost-meter —— DSH profile patch 插入块（手动 / 热加载安装用）
+# ============================================================================
+# 目标文件：
+#   $DSH_HOME/profiles/<profile>/cordis.patch.yml
+#   （DSH_HOME 缺省 ~/.dsh；官方桌面端 profile 名为 desktop，由应用自己管理）
+#
+# 用法：把下面这一整个 "- insert:" 块追加到该文件末尾（它是顶层 YAML 数组的
+# 一个元素，与文件里已有的 "- id: ..." 元素平级）。保存后 dsh-hmr 会在
+# 约 2~5 秒内热加载，无需重启应用。
+#
+# 注意事项：
+# 1. 只改 cordis.patch.yml 这一个文件；不要改 cordis.yml。
+# 2. id 必须唯一（本插件用 dsh-cost-meter）。若以后要"换实现重新挂载"，改 id
+#    或改 name 指向新的文件路径（同 URL 的 host 模块会被 ESM 缓存，见 INSTALL.md）。
+# 3. name 是本插件 host 入口的绝对路径。Windows 正斜杠绝对路径可直接写；
+#    等价的官方写法是 file:/// 开头的 URL。路径务必单引号包裹。
+# 4. 卸载 = 删除本块并保存；host 路由/投影会随 fiber 卸载自动注销。
+# 5. 如果通过 dsh plugin add（bundle 安装）已经装过，不要再追加本块，
+#    否则同一 id 会插两次。
+
+- insert:
+    - id: dsh-cost-meter
+      name: '<path-to-repo>/lib/index.js'
+      # 等价写法（二选一，不要两行都留）：
+      # name: 'file:///<path-to-repo>/lib/index.js'
