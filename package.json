@@ -1,6 +1,6 @@
 {
   "name": "dsh-cost-meter",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Estimated CNY API cost for each turn and for the session token total in the DSH composer, using DeepSeek per-model and peak/off-peak pricing, with a separate subagent cost breakdown.",
   "keywords": [
     "dsh",
@@ -28,6 +28,7 @@
     }
   },
   "files": [
+    "assets",
     "lib",
     "client",
     "cordis.patch.yml",

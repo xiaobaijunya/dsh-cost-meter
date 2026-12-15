@@ -32,7 +32,7 @@ Amounts are **estimates** from the official price list and the timestamps of rec
 - **Release tarball** (no build step):
 
   ```sh
-  dsh plugin --profile <profile> add https://github.com/xiaobaijunya/dsh-cost-meter/releases/download/v0.2.0/dsh-cost-meter-0.2.0.tgz
+  dsh plugin --profile <profile> add https://github.com/xiaobaijunya/dsh-cost-meter/releases/download/v0.2.1/dsh-cost-meter-0.2.1.tgz
   ```
 
 - **Manual profile patch** (any deployment): append one `insert` row to the profile's `cordis.patch.yml` pointing at this repository's `lib/index.js`; DSH's HMR applies it in a few seconds. See [tools/INSTALL.md](tools/INSTALL.md) for the exact block, verification and rollback.
@@ -105,7 +105,7 @@ MIT — see [LICENSE](LICENSE).
 - **Release tarball**（无需构建）：
 
   ```sh
-  dsh plugin --profile <profile> add https://github.com/xiaobaijunya/dsh-cost-meter/releases/download/v0.2.0/dsh-cost-meter-0.2.0.tgz
+  dsh plugin --profile <profile> add https://github.com/xiaobaijunya/dsh-cost-meter/releases/download/v0.2.1/dsh-cost-meter-0.2.1.tgz
   ```
 
 - **手动 profile patch**（任意部署）：在 profile 的 `cordis.patch.yml` 追加一个 `insert` 条目指向本仓库 `lib/index.js`，DSH 的 HMR 会在数秒内热加载。完整步骤、验收与回滚见 [tools/INSTALL.md](tools/INSTALL.md)。

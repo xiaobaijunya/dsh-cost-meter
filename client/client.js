@@ -18,7 +18,7 @@ window.__ModuleLoader__.load({ id: 'dsh-cost-meter', factory: (require) => {
 	/** Locale namespace owned by this plugin. */
 	var NS = 'dsh-cost-meter';
 	/** Version reported to the host status file. */
-	var VERSION = '0.2.0';
+	var VERSION = '0.2.1';
 	/** Plugin name exposed to the Cordis loader. */
 	var PLUGIN_NAME = 'dsh-cost-meter-client';
 

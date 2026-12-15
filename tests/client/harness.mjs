@@ -705,7 +705,7 @@ check('client-active diagnostics POST', () => {
   const events = posted.slice(postedBefore).map((entry) => entry.body);
   const active = events.filter((body) => body && body.kind === 'client-active');
   eq(active.length, 1, 'client-active count');
-  eq(active[0].version, '0.2.0', 'version');
+  eq(active[0].version, '0.2.1', 'version');
   eq(active[0].primitivesOk, true, 'primitivesOk');
   eq(active[0].errors.length, 0, 'errors empty');
   const registrationsPosted = active[0].registrations;

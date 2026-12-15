@@ -18,6 +18,7 @@ export const TESTS = [
   { name: 'apply', path: './apply.test.mjs' },
   { name: 'replay', path: './replay.test.mjs' },
   { name: 'subagents', path: './subagents.test.mjs' },
+  { name: 'package', path: './package.test.mjs' },
 ]
 
 /**
